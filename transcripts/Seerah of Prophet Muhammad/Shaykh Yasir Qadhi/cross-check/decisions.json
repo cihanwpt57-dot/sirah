@@ -1,0 +1,2078 @@
+[
+{
+"whisper": "Luhayf",
+"to": "Luhay",
+"lessons": [
+"004"
+],
+"arqadhi_form": "Luhay"
+},
+{
+"whisper": "al-Hayy",
+"to": "Luhay",
+"lessons": [
+"004"
+],
+"arqadhi_form": "Luhay"
+},
+{
+"whisper": "al-Luhayn",
+"to": "Luhay",
+"lessons": [
+"004"
+],
+"arqadhi_form": "Luhay"
+},
+{
+"whisper": "Qusri",
+"to": "Quss",
+"lessons": [
+"004"
+],
+"arqadhi_form": "Quss"
+},
+{
+"whisper": "Huwaraqah",
+"to": "Waraqa",
+"lessons": [
+"004"
+],
+"arqadhi_form": "Waraqa"
+},
+{
+"whisper": "Lufayl",
+"to": "Nufayl",
+"lessons": [
+"004"
+],
+"arqadhi_form": "Nufayl"
+},
+{
+"whisper": "Mazdan",
+"to": "Mazda",
+"lessons": [
+"004"
+],
+"arqadhi_form": "Mazda"
+},
+{
+"whisper": "Lughay",
+"to": "Lu'ayy",
+"lessons": [
+"005"
+],
+"arqadhi_form": "Lu'ayy"
+},
+{
+"whisper": "Anzal",
+"to": "Ansari",
+"lessons": [
+"005"
+],
+"arqadhi_form": "Ansari"
+},
+{
+"whisper": "Tajash",
+"to": "Jahsh",
+"lessons": [
+"005",
+"055"
+],
+"arqadhi_form": "Jahsh"
+},
+{
+"whisper": "Faltimids",
+"to": "Fatimids",
+"lessons": [
+"006"
+],
+"arqadhi_form": "Fatimids"
+},
+{
+"whisper": "Faltimid",
+"to": "Fatimid",
+"lessons": [
+"006"
+],
+"arqadhi_form": "Fatimids"
+},
+{
+"whisper": "Qahdan",
+"to": "Qahtan",
+"lessons": [
+"003"
+],
+"arqadhi_form": "Qahtanis"
+},
+{
+"whisper": "Qahdani",
+"to": "Qahtani",
+"lessons": [
+"003"
+],
+"arqadhi_form": "Qahtanis"
+},
+{
+"whisper": "Mustanah",
+"to": "Musnad",
+"lessons": [
+"007"
+],
+"arqadhi_form": "Musnad"
+},
+{
+"whisper": "Hanba",
+"to": "Hanbal",
+"lessons": [
+"007"
+],
+"arqadhi_form": "Hanbal"
+},
+{
+"whisper": "ajlan",
+"to": "Aylan",
+"lessons": [
+"008"
+],
+"arqadhi_form": "Aylan"
+},
+{
+"whisper": "Mahzum",
+"to": "Makhzum",
+"lessons": [
+"009"
+],
+"arqadhi_form": "Makhzum"
+},
+{
+"whisper": "Ukkav",
+"to": "Ukkadh",
+"lessons": [
+"010"
+],
+"arqadhi_form": "Ukkadh"
+},
+{
+"whisper": "Tijash",
+"to": "Jahsh",
+"lessons": [
+"010",
+"050",
+"052",
+"055",
+"056",
+"068"
+],
+"arqadhi_form": "Jahsh"
+},
+{
+"whisper": "jubilee",
+"to": "Jibril",
+"lessons": [
+"011",
+"022"
+],
+"arqadhi_form": "Jibril"
+},
+{
+"whisper": "Haditha",
+"to": "Harithah",
+"lessons": [
+"011"
+],
+"arqadhi_form": "Harithah"
+},
+{
+"whisper": "As'ud",
+"to": "Mas'ud",
+"lessons": [
+"011"
+],
+"arqadhi_form": "Mas'ud"
+},
+{
+"whisper": "Maghzum",
+"to": "Makhzum",
+"lessons": [
+"013",
+"080"
+],
+"arqadhi_form": "Makhzum"
+},
+{
+"whisper": "al-Rabi'ah",
+"to": "Rabi'ah",
+"lessons": [
+"013",
+"015",
+"020",
+"037",
+"038"
+],
+"arqadhi_form": "Rabi'ah"
+},
+{
+"whisper": "Uthba",
+"to": "Utbah",
+"lessons": [
+"013",
+"038"
+],
+"arqadhi_form": "Utbah"
+},
+{
+"whisper": "Uthbah",
+"to": "Utbah",
+"lessons": [
+"013"
+],
+"arqadhi_form": "Utbah"
+},
+{
+"whisper": "Ritba",
+"to": "Utbah",
+"lessons": [
+"013"
+],
+"arqadhi_form": "Utbah"
+},
+{
+"whisper": "Timothy",
+"to": "Tirmidhi",
+"lessons": [
+"014"
+],
+"arqadhi_form": "Tirmidhi"
+},
+{
+"whisper": "belad",
+"to": "Bilal",
+"lessons": [
+"014"
+],
+"arqadhi_form": "Bilal"
+},
+{
+"whisper": "al-Bilal",
+"to": "Bilal",
+"lessons": [
+"014"
+],
+"arqadhi_form": "Bilal"
+},
+{
+"whisper": "Jahan",
+"to": "Jahl",
+"lessons": [
+"014"
+],
+"arqadhi_form": "Jud'an"
+},
+{
+"whisper": "ruqba",
+"to": "Uqba",
+"lessons": [
+"015"
+],
+"arqadhi_form": "Uqba"
+},
+{
+"whisper": "Mu'ayth",
+"to": "Mu'ayt",
+"lessons": [
+"015"
+],
+"arqadhi_form": "Mu'ayt"
+},
+{
+"whisper": "Mu'ayyad",
+"to": "Mu'ayt",
+"lessons": [
+"015"
+],
+"arqadhi_form": "Mas'ud"
+},
+{
+"whisper": "mazum",
+"to": "Makhzum",
+"lessons": [
+"015"
+],
+"arqadhi_form": "Makhzum"
+},
+{
+"whisper": "Khabba",
+"to": "Khabbab",
+"lessons": [
+"015"
+],
+"arqadhi_form": "Khabbab"
+},
+{
+"whisper": "Umayl",
+"to": "Umayr",
+"lessons": [
+"015"
+],
+"arqadhi_form": "Umar"
+},
+{
+"whisper": "Himban",
+"to": "Hibban",
+"lessons": [
+"016"
+],
+"arqadhi_form": "Hibban"
+},
+{
+"whisper": "bakar's",
+"to": "Bakr's",
+"lessons": [
+"017"
+],
+"arqadhi_form": "Bakr"
+},
+{
+"whisper": "Rithman's",
+"to": "Uthman's",
+"lessons": [
+"017"
+],
+"arqadhi_form": "Uthman"
+},
+{
+"whisper": "jaffa",
+"to": "Ja'far",
+"lessons": [
+"017"
+],
+"arqadhi_form": "Ja'far"
+},
+{
+"whisper": "Niga",
+"to": "Negus",
+"lessons": [
+"017"
+],
+"arqadhi_form": "Negus"
+},
+{
+"whisper": "Umaymah",
+"to": "Umayya",
+"lessons": [
+"018"
+],
+"arqadhi_form": "Umayya"
+},
+{
+"whisper": "Mu'tamim",
+"to": "Mut'im",
+"lessons": [
+"018",
+"020"
+],
+"arqadhi_form": "Mut'im"
+},
+{
+"whisper": "Talik",
+"to": "Talib",
+"lessons": [
+"019"
+],
+"arqadhi_form": "Talib"
+},
+{
+"whisper": "Jahan",
+"to": "Jahl",
+"lessons": [
+"019",
+"037"
+],
+"arqadhi_form": "Jahal"
+},
+{
+"whisper": "haditha",
+"to": "Harithah",
+"lessons": [
+"020",
+"041"
+],
+"arqadhi_form": "Harithah"
+},
+{
+"whisper": "taqif",
+"to": "Thaqif",
+"lessons": [
+"020",
+"083"
+],
+"arqadhi_form": "Ta'if"
+},
+{
+"whisper": "Mu'tamim",
+"to": "Mut'im",
+"lessons": [
+"020"
+],
+"arqadhi_form": "Mut'ims"
+},
+{
+"whisper": "Jamran",
+"to": "Jamra",
+"lessons": [
+"021"
+],
+"arqadhi_form": "Jamra"
+},
+{
+"whisper": "jibri",
+"to": "Jibril",
+"lessons": [
+"022"
+],
+"arqadhi_form": "Jibril"
+},
+{
+"whisper": "jubilee's",
+"to": "Jibril's",
+"lessons": [
+"022"
+],
+"arqadhi_form": "Jibril's"
+},
+{
+"whisper": "Juraid",
+"to": "Jurayj",
+"lessons": [
+"023"
+],
+"arqadhi_form": "Jurayj"
+},
+{
+"whisper": "kinder",
+"to": "Kindah",
+"lessons": [
+"024"
+],
+"arqadhi_form": "Kindah"
+},
+{
+"whisper": "Tha'naba",
+"to": "Tha'laba",
+"lessons": [
+"024"
+],
+"arqadhi_form": "Tha'laba"
+},
+{
+"whisper": "Tassifon",
+"to": "Ctesiphon",
+"lessons": [
+"024"
+],
+"arqadhi_form": "Ctesiphon"
+},
+{
+"whisper": "Qais",
+"to": "Qabisah",
+"lessons": [
+"024"
+],
+"arqadhi_form": "Qabisah"
+},
+{
+"whisper": "Hudhayr",
+"to": "Hudayr",
+"lessons": [
+"025"
+],
+"arqadhi_form": "Hudayr"
+},
+{
+"whisper": "Assad",
+"to": "As'ad",
+"lessons": [
+"025"
+],
+"arqadhi_form": "Sa'd"
+},
+{
+"whisper": "Khazras",
+"to": "Khazraj",
+"lessons": [
+"025"
+],
+"arqadhi_form": "Khazraj"
+},
+{
+"whisper": "Khazrat",
+"to": "Khazraj",
+"lessons": [
+"025"
+],
+"arqadhi_form": "Khazraj"
+},
+{
+"whisper": "Manda Ian",
+"to": "Mandaeans",
+"lessons": [
+"026"
+],
+"arqadhi_form": "Mandaeans"
+},
+{
+"whisper": "Musayba",
+"to": "Nusayba",
+"lessons": [
+"026"
+],
+"arqadhi_form": "Musaylimah"
+},
+{
+"whisper": "Qusayd",
+"to": "Qusayy",
+"lessons": [
+"027"
+],
+"arqadhi_form": "Quraysh"
+},
+{
+"whisper": "Uraqiq",
+"to": "Urayqit",
+"lessons": [
+"027"
+],
+"arqadhi_form": "Urayqit"
+},
+{
+"whisper": "uraqiq",
+"to": "Urayqit",
+"lessons": [
+"027"
+],
+"arqadhi_form": "Urayqit"
+},
+{
+"whisper": "Raqqa",
+"to": "Suraqa",
+"lessons": [
+"027"
+],
+"arqadhi_form": "Suraqa"
+},
+{
+"whisper": "Mudhlej",
+"to": "Mudlij",
+"lessons": [
+"027"
+],
+"arqadhi_form": "Mudlij"
+},
+{
+"whisper": "Ba'abad",
+"to": "Ma'bad",
+"lessons": [
+"028"
+],
+"arqadhi_form": "Ma'bad"
+},
+{
+"whisper": "Al-Ma'bad",
+"to": "Ma'bad",
+"lessons": [
+"028"
+],
+"arqadhi_form": "Ma'bad"
+},
+{
+"whisper": "khazars",
+"to": "Khazraj",
+"lessons": [
+"029",
+"046"
+],
+"arqadhi_form": "Khazraj"
+},
+{
+"whisper": "azim",
+"to": "Azib",
+"lessons": [
+"029"
+],
+"arqadhi_form": "Azib"
+},
+{
+"whisper": "Awsan",
+"to": "Aws and",
+"lessons": [
+"024"
+],
+"arqadhi_form": "Aws"
+},
+{
+"whisper": "Fuday",
+"to": "Fudayk",
+"lessons": [
+"030"
+],
+"arqadhi_form": "Fudayk"
+},
+{
+"whisper": "kulfum",
+"to": "Kulthum",
+"lessons": [
+"031"
+],
+"arqadhi_form": "Kulthum"
+},
+{
+"whisper": "Muhajinun",
+"to": "Muhajirun",
+"lessons": [
+"032"
+],
+"arqadhi_form": "Muhajirun"
+},
+{
+"whisper": "Ansadi",
+"to": "Ansari",
+"lessons": [
+"032"
+],
+"arqadhi_form": "Ansari"
+},
+{
+"whisper": "Jubail",
+"to": "Jibril",
+"lessons": [
+"034"
+],
+"arqadhi_form": "Jibril"
+},
+{
+"whisper": "Handhara",
+"to": "Hanzala",
+"lessons": [
+"034"
+],
+"arqadhi_form": "Hanzala"
+},
+{
+"whisper": "Beruans",
+"to": "Bedouins",
+"lessons": [
+"036"
+],
+"arqadhi_form": "Bedouins"
+},
+{
+"whisper": "Mustadhaq",
+"to": "Mustadrak",
+"lessons": [
+"036"
+],
+"arqadhi_form": "Mustadrak"
+},
+{
+"whisper": "Musadrak",
+"to": "Mustadrak",
+"lessons": [
+"039"
+],
+"arqadhi_form": "Mustadrak"
+},
+{
+"whisper": "Ujba",
+"to": "Utbah",
+"lessons": [
+"037",
+"049"
+],
+"arqadhi_form": "Utbah"
+},
+{
+"whisper": "muad",
+"to": "Mu'adh",
+"lessons": [
+"038",
+"056",
+"087"
+],
+"arqadhi_form": "Mu'adh"
+},
+{
+"whisper": "jahad",
+"to": "Jahl",
+"lessons": [
+"038"
+],
+"arqadhi_form": "Jahal"
+},
+{
+"whisper": "Uthba's",
+"to": "Utbah's",
+"lessons": [
+"038"
+],
+"arqadhi_form": "Utbah"
+},
+{
+"whisper": "Udba",
+"to": "Utbah",
+"lessons": [
+"038"
+],
+"arqadhi_form": "Utbah's"
+},
+{
+"whisper": "al-Munaf",
+"to": "Manaf",
+"lessons": [
+"038"
+],
+"arqadhi_form": "Manaf"
+},
+{
+"whisper": "Baru",
+"to": "Banu",
+"lessons": [
+"039"
+],
+"arqadhi_form": "Banu"
+},
+{
+"whisper": "Utsba",
+"to": "Utbah",
+"lessons": [
+"039"
+],
+"arqadhi_form": "Utbah"
+},
+{
+"whisper": "Kirana",
+"to": "Kinana",
+"lessons": [
+"040"
+],
+"arqadhi_form": "Kinana"
+},
+{
+"whisper": "Baqeer",
+"to": "Baqi'",
+"lessons": [
+"040"
+],
+"arqadhi_form": "Baqi'"
+},
+{
+"whisper": "Rithman",
+"to": "Uthman",
+"lessons": [
+"040"
+],
+"arqadhi_form": "Uthman"
+},
+{
+"whisper": "Iqba",
+"to": "Uqba",
+"lessons": [
+"041"
+],
+"arqadhi_form": "Uqba"
+},
+{
+"whisper": "Umayl",
+"to": "Umayr",
+"lessons": [
+"041"
+],
+"arqadhi_form": "Umayr"
+},
+{
+"whisper": "Salun",
+"to": "Salul",
+"lessons": [
+"041"
+],
+"arqadhi_form": "Salul"
+},
+{
+"whisper": "Habbadids",
+"to": "Habbarids",
+"lessons": [
+"041"
+],
+"arqadhi_form": "Habbarids"
+},
+{
+"whisper": "Haltib",
+"to": "Hatib",
+"lessons": [
+"042",
+"077"
+],
+"arqadhi_form": "Hatib"
+},
+{
+"whisper": "Hathib's",
+"to": "Hatib's",
+"lessons": [
+"042"
+],
+"arqadhi_form": "Hatib's"
+},
+{
+"whisper": "Hathib",
+"to": "Hatib",
+"lessons": [
+"042"
+],
+"arqadhi_form": "Hatib's"
+},
+{
+"whisper": "Kabul",
+"to": "Ka'b",
+"lessons": [
+"043"
+],
+"arqadhi_form": "Ka'b"
+},
+{
+"whisper": "Saluh",
+"to": "Salul",
+"lessons": [
+"043",
+"093"
+],
+"arqadhi_form": "Salul"
+},
+{
+"whisper": "Qarut",
+"to": "Qarqarat",
+"lessons": [
+"044"
+],
+"arqadhi_form": "Qarqarat"
+},
+{
+"whisper": "Salih",
+"to": "Salit",
+"lessons": [
+"044"
+],
+"arqadhi_form": "Salit"
+},
+{
+"whisper": "Maslam",
+"to": "Maslamah",
+"lessons": [
+"044"
+],
+"arqadhi_form": "Maslamah's"
+},
+{
+"whisper": "Masnama",
+"to": "Maslamah",
+"lessons": [
+"044"
+],
+"arqadhi_form": "Maslamah"
+},
+{
+"whisper": "Iklimah",
+"to": "Ikrimah",
+"lessons": [
+"046"
+],
+"arqadhi_form": "Ikrimah"
+},
+{
+"whisper": "Sarul",
+"to": "Salul",
+"lessons": [
+"046"
+],
+"arqadhi_form": "Salul"
+},
+{
+"whisper": "al-Wahid",
+"to": "al-Walid",
+"lessons": [
+"048"
+],
+"arqadhi_form": "Khalid"
+},
+{
+"whisper": "Jubay",
+"to": "Jubayr",
+"lessons": [
+"048"
+],
+"arqadhi_form": "Jubayr"
+},
+{
+"whisper": "Quzban",
+"to": "Quzman",
+"lessons": [
+"048"
+],
+"arqadhi_form": "Quzman"
+},
+{
+"whisper": "Usaidim",
+"to": "Usayrim",
+"lessons": [
+"048"
+],
+"arqadhi_form": "Usayrim"
+},
+{
+"whisper": "Usaylim",
+"to": "Usayrim",
+"lessons": [
+"048"
+],
+"arqadhi_form": "Usayrim"
+},
+{
+"whisper": "Asmaaz",
+"to": "Asma",
+"lessons": [
+"049"
+],
+"arqadhi_form": "Asma"
+},
+{
+"whisper": "Hamana",
+"to": "Hamnah",
+"lessons": [
+"050"
+],
+"arqadhi_form": "Hamzah"
+},
+{
+"whisper": "Hamala",
+"to": "Hamnah",
+"lessons": [
+"056"
+],
+"arqadhi_form": "Hammanah"
+},
+{
+"whisper": "Hamana",
+"to": "Hamnah",
+"lessons": [
+"056"
+],
+"arqadhi_form": "Hassan"
+},
+{
+"whisper": "Alwan",
+"to": "al-Awwam",
+"lessons": [
+"050"
+],
+"arqadhi_form": "Ali-Imran"
+},
+{
+"whisper": "Iqlimah",
+"to": "Ikrimah",
+"lessons": [
+"050"
+],
+"arqadhi_form": "Ikrimah"
+},
+{
+"whisper": "Tulaikha",
+"to": "Tulayha",
+"lessons": [
+"051",
+"058"
+],
+"arqadhi_form": "Tulayha"
+},
+{
+"whisper": "Khadid",
+"to": "Khalid",
+"lessons": [
+"051"
+],
+"arqadhi_form": "Khalid"
+},
+{
+"whisper": "Baqir",
+"to": "Baqi'",
+"lessons": [
+"052",
+"061",
+"097",
+"101"
+],
+"arqadhi_form": "Baqi'"
+},
+{
+"whisper": "orashia",
+"to": "Qureshiyah",
+"lessons": [
+"052"
+],
+"arqadhi_form": "Qureshiyah"
+},
+{
+"whisper": "ghatapan",
+"to": "Ghatafan",
+"lessons": [
+"052"
+],
+"arqadhi_form": "Ghatafan"
+},
+{
+"whisper": "Maslam",
+"to": "Maslamah",
+"lessons": [
+"053"
+],
+"arqadhi_form": "Islam"
+},
+{
+"whisper": "Nadiyah",
+"to": "Nadir",
+"lessons": [
+"053"
+],
+"arqadhi_form": "Nadir"
+},
+{
+"whisper": "Quraidah",
+"to": "Qurayza",
+"lessons": [
+"053",
+"057",
+"058",
+"059",
+"060",
+"061"
+],
+"arqadhi_form": "Qurayza"
+},
+{
+"whisper": "Quraida",
+"to": "Qurayza",
+"lessons": [
+"053",
+"059",
+"061"
+],
+"arqadhi_form": "Qurayza"
+},
+{
+"whisper": "qurayda",
+"to": "Qurayza",
+"lessons": [
+"053"
+],
+"arqadhi_form": "Qurayza"
+},
+{
+"whisper": "baru",
+"to": "Banu",
+"lessons": [
+"053"
+],
+"arqadhi_form": "Banu"
+},
+{
+"whisper": "Muraiseer",
+"to": "Muraysi'",
+"lessons": [
+"054",
+"055"
+],
+"arqadhi_form": "Muraysi'"
+},
+{
+"whisper": "Juwaydia",
+"to": "Juwayriyya",
+"lessons": [
+"054",
+"069"
+],
+"arqadhi_form": "Juwayriyya"
+},
+{
+"whisper": "Juwaydiyah",
+"to": "Juwayriyya",
+"lessons": [
+"054"
+],
+"arqadhi_form": "Juwayriyya"
+},
+{
+"whisper": "Alqam",
+"to": "Arqam",
+"lessons": [
+"055",
+"073"
+],
+"arqadhi_form": "Arqam"
+},
+{
+"whisper": "Ubaid",
+"to": "Ubayy",
+"lessons": [
+"055"
+],
+"arqadhi_form": "Ubayy"
+},
+{
+"whisper": "mislah",
+"to": "Mistah",
+"lessons": [
+"056"
+],
+"arqadhi_form": "Mistah"
+},
+{
+"whisper": "Mishtah's",
+"to": "Mistah's",
+"lessons": [
+"056"
+],
+"arqadhi_form": "Mistah"
+},
+{
+"whisper": "Husamah",
+"to": "Usama",
+"lessons": [
+"056"
+],
+"arqadhi_form": "Usama's"
+},
+{
+"whisper": "Husamah's",
+"to": "Usama's",
+"lessons": [
+"056"
+],
+"arqadhi_form": "Usama"
+},
+{
+"whisper": "Mislah",
+"to": "Mistah",
+"lessons": [
+"056"
+],
+"arqadhi_form": "Mistah"
+},
+{
+"whisper": "Safran",
+"to": "Safwan",
+"lessons": [
+"056"
+],
+"arqadhi_form": "Safwan"
+},
+{
+"whisper": "Qatafan",
+"to": "Ghatafan",
+"lessons": [
+"057"
+],
+"arqadhi_form": "Ghatafan"
+},
+{
+"whisper": "Anasal",
+"to": "Ansar",
+"lessons": [
+"057"
+],
+"arqadhi_form": "Anas"
+},
+{
+"whisper": "tesifon",
+"to": "Ctesiphon",
+"lessons": [
+"058"
+],
+"arqadhi_form": "Ctesiphon"
+},
+{
+"whisper": "qurayla",
+"to": "Qurayza",
+"lessons": [
+"058"
+],
+"arqadhi_form": "Quraysh"
+},
+{
+"whisper": "khaybat",
+"to": "Khaybar",
+"lessons": [
+"058"
+],
+"arqadhi_form": "Khaybar"
+},
+{
+"whisper": "Huryay",
+"to": "Huyayy",
+"lessons": [
+"058"
+],
+"arqadhi_form": "Huyayy"
+},
+{
+"whisper": "Zubay",
+"to": "Zubayr",
+"lessons": [
+"059"
+],
+"arqadhi_form": "Zubayr"
+},
+{
+"whisper": "Naufa's",
+"to": "Nawfal's",
+"lessons": [
+"059"
+],
+"arqadhi_form": "Nawfal's"
+},
+{
+"whisper": "Hibab",
+"to": "Hiban",
+"lessons": [
+"059"
+],
+"arqadhi_form": "Hiban"
+},
+{
+"whisper": "Qarayda",
+"to": "Qurayza",
+"lessons": [
+"060",
+"061"
+],
+"arqadhi_form": "Qurayza"
+},
+{
+"whisper": "Qurayl",
+"to": "Qurayza",
+"lessons": [
+"060",
+"061",
+"068"
+],
+"arqadhi_form": "Qurayza"
+},
+{
+"whisper": "Quraizah",
+"to": "Qurayza",
+"lessons": [
+"060"
+],
+"arqadhi_form": "Quran"
+},
+{
+"whisper": "Quraidah",
+"to": "Qurayza",
+"lessons": [
+"060"
+],
+"arqadhi_form": "Quran"
+},
+{
+"whisper": "Ghafafani",
+"to": "Ghatafani",
+"lessons": [
+"060"
+],
+"arqadhi_form": "Ghatafani"
+},
+{
+"whisper": "Nubaba",
+"to": "Lubaba",
+"lessons": [
+"061"
+],
+"arqadhi_form": "Lubaba"
+},
+{
+"whisper": "Qurayah",
+"to": "Qurayza",
+"lessons": [
+"061"
+],
+"arqadhi_form": "Quran"
+},
+{
+"whisper": "Athal",
+"to": "Uthal",
+"lessons": [
+"062",
+"096"
+],
+"arqadhi_form": "Uthal"
+},
+{
+"whisper": "Al-Hiyan",
+"to": "Lahyan",
+"lessons": [
+"062"
+],
+"arqadhi_form": "Lahyan"
+},
+{
+"whisper": "Zayna",
+"to": "Zaynab",
+"lessons": [
+"062",
+"069",
+"070"
+],
+"arqadhi_form": "Zaynab"
+},
+{
+"whisper": "hudaybir",
+"to": "Hudaybiyyah",
+"lessons": [
+"063"
+],
+"arqadhi_form": "Hudaybiyyah"
+},
+{
+"whisper": "buddha",
+"to": "Budayl",
+"lessons": [
+"064"
+],
+"arqadhi_form": "Budayl"
+},
+{
+"whisper": "Taqif",
+"to": "Thaqif",
+"lessons": [
+"064",
+"082",
+"083",
+"086"
+],
+"arqadhi_form": "Thaqif"
+},
+{
+"whisper": "Mughidah",
+"to": "Mughira",
+"lessons": [
+"064"
+],
+"arqadhi_form": "Mughira"
+},
+{
+"whisper": "Kharash",
+"to": "Khirash",
+"lessons": [
+"064"
+],
+"arqadhi_form": "Khuza'a"
+},
+{
+"whisper": "janda",
+"to": "Jandal",
+"lessons": [
+"065"
+],
+"arqadhi_form": "Jandal"
+},
+{
+"whisper": "ubaib",
+"to": "Ubayy",
+"lessons": [
+"066"
+],
+"arqadhi_form": "Ubayy"
+},
+{
+"whisper": "jander",
+"to": "Jandal",
+"lessons": [
+"066"
+],
+"arqadhi_form": "Jandal"
+},
+{
+"whisper": "Jander",
+"to": "Jandal",
+"lessons": [
+"066"
+],
+"arqadhi_form": "Jandal"
+},
+{
+"whisper": "khaybah",
+"to": "Khaybar",
+"lessons": [
+"068"
+],
+"arqadhi_form": "Khaybar"
+},
+{
+"whisper": "maslam",
+"to": "Maslamah",
+"lessons": [
+"068"
+],
+"arqadhi_form": "Muslims"
+},
+{
+"whisper": "Maslam",
+"to": "Maslamah",
+"lessons": [
+"068"
+],
+"arqadhi_form": "Muslims"
+},
+{
+"whisper": "al-Aqwa",
+"to": "al-Akwa",
+"lessons": [
+"068"
+],
+"arqadhi_form": "Ali"
+},
+{
+"whisper": "Mustadib",
+"to": "Musnad",
+"lessons": [
+"069"
+],
+"arqadhi_form": "Musnad"
+},
+{
+"whisper": "Muammar",
+"to": "Muammal",
+"lessons": [
+"069"
+],
+"arqadhi_form": "Muammal"
+},
+{
+"whisper": "Muqatir",
+"to": "Muqatil",
+"lessons": [
+"069"
+],
+"arqadhi_form": "Muqatil"
+},
+{
+"whisper": "Muqatid",
+"to": "Muqatil",
+"lessons": [
+"069"
+],
+"arqadhi_form": "Muqatil"
+},
+{
+"whisper": "Jahshan",
+"to": "Jahsh",
+"lessons": [
+"070"
+],
+"arqadhi_form": "Jahsh"
+},
+{
+"whisper": "Yassif",
+"to": "Yasir",
+"lessons": [
+"070"
+],
+"arqadhi_form": "Yasir"
+},
+{
+"whisper": "Zaynah",
+"to": "Zaynab",
+"lessons": [
+"070"
+],
+"arqadhi_form": "Zaynab"
+},
+{
+"whisper": "Khaybah",
+"to": "Khaybar",
+"lessons": [
+"070"
+],
+"arqadhi_form": "Khaybar"
+},
+{
+"whisper": "Khaibah",
+"to": "Khaybar",
+"lessons": [
+"070"
+],
+"arqadhi_form": "Khaybar"
+},
+{
+"whisper": "Bahdan",
+"to": "Badhan",
+"lessons": [
+"071"
+],
+"arqadhi_form": "Badhan"
+},
+{
+"whisper": "badan",
+"to": "Badhan",
+"lessons": [
+"071"
+],
+"arqadhi_form": "Badhan"
+},
+{
+"whisper": "Tasifan",
+"to": "Ctesiphon",
+"lessons": [
+"071"
+],
+"arqadhi_form": "Ctesiphon"
+},
+{
+"whisper": "tesafon",
+"to": "Ctesiphon",
+"lessons": [
+"071"
+],
+"arqadhi_form": "Ctesiphon"
+},
+{
+"whisper": "Jum'ah",
+"to": "Jumada",
+"lessons": [
+"071",
+"100"
+],
+"arqadhi_form": "Jumada"
+},
+{
+"whisper": "Ba'dan",
+"to": "Badhan",
+"lessons": [
+"071"
+],
+"arqadhi_form": "Badhan"
+},
+{
+"whisper": "Salif",
+"to": "Sarif",
+"lessons": [
+"072"
+],
+"arqadhi_form": "Sarif"
+},
+{
+"whisper": "jashi",
+"to": "Najashi",
+"lessons": [
+"072"
+],
+"arqadhi_form": "Najashi"
+},
+{
+"whisper": "Lugham",
+"to": "Lakhm",
+"lessons": [
+"073"
+],
+"arqadhi_form": "Judham"
+},
+{
+"whisper": "Hadithah",
+"to": "Harithah",
+"lessons": [
+"073"
+],
+"arqadhi_form": "Harithah"
+},
+{
+"whisper": "harira",
+"to": "Hurairah",
+"lessons": [
+"073"
+],
+"arqadhi_form": "Harithah"
+},
+{
+"whisper": "Umay says",
+"to": "Umays",
+"lessons": [
+"074"
+],
+"arqadhi_form": "Umays"
+},
+{
+"whisper": "Sa'aq",
+"to": "Ishaq",
+"lessons": [
+"074"
+],
+"arqadhi_form": "Ishaq"
+},
+{
+"whisper": "Mu'tamim",
+"to": "Mut'im",
+"lessons": [
+"075"
+],
+"arqadhi_form": "Mu'tah"
+},
+{
+"whisper": "Muhallib",
+"to": "Muhallim",
+"lessons": [
+"075"
+],
+"arqadhi_form": "Muhallim"
+},
+{
+"whisper": "al-Nuhayy",
+"to": "Luhay",
+"lessons": [
+"076"
+],
+"arqadhi_form": "Luhay"
+},
+{
+"whisper": "hajan",
+"to": "Hajar",
+"lessons": [
+"076"
+],
+"arqadhi_form": "Hajar"
+},
+{
+"whisper": "Hathib",
+"to": "Hatib",
+"lessons": [
+"077"
+],
+"arqadhi_form": "Hatib"
+},
+{
+"whisper": "Haltab",
+"to": "Hatib",
+"lessons": [
+"077"
+],
+"arqadhi_form": "Hatib"
+},
+{
+"whisper": "Halti",
+"to": "Hatib",
+"lessons": [
+"077"
+],
+"arqadhi_form": "Hatib"
+},
+{
+"whisper": "budair",
+"to": "Budayl",
+"lessons": [
+"078"
+],
+"arqadhi_form": "Budayl"
+},
+{
+"whisper": "Huwaidith",
+"to": "Huwayrith",
+"lessons": [
+"079"
+],
+"arqadhi_form": "Huwayrith"
+},
+{
+"whisper": "Hinn's",
+"to": "Hind's",
+"lessons": [
+"080"
+],
+"arqadhi_form": "Hind's"
+},
+{
+"whisper": "Fudhal",
+"to": "Fudala",
+"lessons": [
+"080"
+],
+"arqadhi_form": "Fudala"
+},
+{
+"whisper": "Ubayr",
+"to": "Umayr",
+"lessons": [
+"080"
+],
+"arqadhi_form": "Umayr"
+},
+{
+"whisper": "Iqlimah",
+"to": "Ikrimah",
+"lessons": [
+"080"
+],
+"arqadhi_form": "Islam"
+},
+{
+"whisper": "Qahafa",
+"to": "Quhafa",
+"lessons": [
+"080",
+"081"
+],
+"arqadhi_form": "Quhafa's"
+},
+{
+"whisper": "Qahafa's",
+"to": "Quhafa's",
+"lessons": [
+"080"
+],
+"arqadhi_form": "Quhafa"
+},
+{
+"whisper": "Saham",
+"to": "Sahm",
+"lessons": [
+"081"
+],
+"arqadhi_form": "Islam"
+},
+{
+"whisper": "Akhil",
+"to": "Aqil",
+"lessons": [
+"081"
+],
+"arqadhi_form": "Ali"
+},
+{
+"whisper": "faqif",
+"to": "Thaqif",
+"lessons": [
+"082"
+],
+"arqadhi_form": "Thaqif"
+},
+{
+"whisper": "Anwalt",
+"to": "Anwat",
+"lessons": [
+"082"
+],
+"arqadhi_form": "Anwat"
+},
+{
+"whisper": "Taqif",
+"to": "Thaqif",
+"lessons": [
+"083",
+"086",
+"095"
+],
+"arqadhi_form": "Ta'if"
+},
+{
+"whisper": "taqif",
+"to": "Thaqif",
+"lessons": [
+"083",
+"095",
+"096"
+],
+"arqadhi_form": "Thaqif"
+},
+{
+"whisper": "At-Tayyib",
+"to": "Tayy",
+"lessons": [
+"084"
+],
+"arqadhi_form": "Talib"
+},
+{
+"whisper": "Hadi",
+"to": "Adi",
+"lessons": [
+"084"
+],
+"arqadhi_form": "Hatim"
+},
+{
+"whisper": "hadi",
+"to": "Adi",
+"lessons": [
+"084"
+],
+"arqadhi_form": "Hatim"
+},
+{
+"whisper": "Talim",
+"to": "Talib",
+"lessons": [
+"085"
+],
+"arqadhi_form": "Talib"
+},
+{
+"whisper": "Tita Buk",
+"to": "Tabuk",
+"lessons": [
+"087"
+],
+"arqadhi_form": "Tabuk"
+},
+{
+"whisper": "Asaq",
+"to": "Asakir",
+"lessons": [
+"087"
+],
+"arqadhi_form": "Asakir"
+},
+{
+"whisper": "Hassanid",
+"to": "Ghassanid",
+"lessons": [
+"087"
+],
+"arqadhi_form": "Ghassanid"
+},
+{
+"whisper": "Hassanids",
+"to": "Ghassanids",
+"lessons": [
+"087"
+],
+"arqadhi_form": "Ghassanid"
+},
+{
+"whisper": "Balevi",
+"to": "Barelvi",
+"lessons": [
+"088"
+],
+"arqadhi_form": "Barelvi"
+},
+{
+"whisper": "gassanids",
+"to": "Ghassanids",
+"lessons": [
+"088"
+],
+"arqadhi_form": "Ghassan"
+},
+{
+"whisper": "gassanis",
+"to": "Ghassanids",
+"lessons": [
+"088"
+],
+"arqadhi_form": "Ghassanids"
+},
+{
+"whisper": "ubaid",
+"to": "Ubayy",
+"lessons": [
+"090"
+],
+"arqadhi_form": "Ubayy"
+},
+{
+"whisper": "al-Wathil",
+"to": "Wathila",
+"lessons": [
+"090"
+],
+"arqadhi_form": "Wathila"
+},
+{
+"whisper": "haithama",
+"to": "Khaythama",
+"lessons": [
+"090"
+],
+"arqadhi_form": "Khaythama"
+},
+{
+"whisper": "Ahsan",
+"to": "Aws and",
+"lessons": [
+"090"
+],
+"arqadhi_form": "Aws"
+},
+{
+"whisper": "niyatul",
+"to": "Thaniyatul",
+"lessons": [
+"091"
+],
+"arqadhi_form": "Thaniyat"
+},
+{
+"whisper": "taniyatul",
+"to": "Thaniyatul",
+"lessons": [
+"091"
+],
+"arqadhi_form": "Thaniyat"
+},
+{
+"whisper": "Ubaidu",
+"to": "Ubayy",
+"lessons": [
+"093"
+],
+"arqadhi_form": "Ubayy"
+},
+{
+"whisper": "Al-Bad",
+"to": "Arbad",
+"lessons": [
+"094"
+],
+"arqadhi_form": "Arbad"
+},
+{
+"whisper": "Luham",
+"to": "Lakhm",
+"lessons": [
+"094"
+],
+"arqadhi_form": "Lakhm"
+},
+{
+"whisper": "Faqif",
+"to": "Thaqif",
+"lessons": [
+"095"
+],
+"arqadhi_form": "Thaqif"
+},
+{
+"whisper": "Al-Musaylimah",
+"to": "Musaylimah",
+"lessons": [
+"096"
+],
+"arqadhi_form": "Musaylimah"
+},
+{
+"whisper": "As-Surah",
+"to": "Surad",
+"lessons": [
+"096"
+],
+"arqadhi_form": "Surad"
+},
+{
+"whisper": "Jura",
+"to": "Jurash",
+"lessons": [
+"096"
+],
+"arqadhi_form": "Jurash"
+},
+{
+"whisper": "nadran",
+"to": "Najran",
+"lessons": [
+"096"
+],
+"arqadhi_form": "Najran"
+},
+{
+"whisper": "malachite",
+"to": "Melkite",
+"lessons": [
+"097"
+],
+"arqadhi_form": "Melkites"
+},
+{
+"whisper": "malachites",
+"to": "Melkites",
+"lessons": [
+"097"
+],
+"arqadhi_form": "Melkite"
+},
+{
+"whisper": "zaina",
+"to": "Zaynab",
+"lessons": [
+"098"
+],
+"arqadhi_form": "Zaynab"
+},
+{
+"whisper": "austrian",
+"to": "Zoroastrian",
+"lessons": [
+"099"
+],
+"arqadhi_form": "Zoroastrian"
+},
+{
+"whisper": "harira",
+"to": "Hurairah",
+"lessons": [
+"099"
+],
+"arqadhi_form": "Hurairah"
+},
+{
+"whisper": "tamattur",
+"to": "Tamattu'",
+"lessons": [
+"100"
+],
+"arqadhi_form": "Tamattu'"
+},
+{
+"whisper": "Mattoh",
+"to": "Tamattu'",
+"lessons": [
+"100"
+],
+"arqadhi_form": "Tamattu'"
+},
+{
+"whisper": "al-Bakr",
+"to": "Abi Bakr",
+"lessons": [
+"100"
+],
+"arqadhi_form": "Bakr"
+},
+{
+"whisper": "Jubilee",
+"to": "Jibril",
+"lessons": [
+"101"
+],
+"arqadhi_form": "Jibril"
+},
+{
+"whisper": "rabir",
+"to": "Rabi'",
+"lessons": [
+"101"
+],
+"arqadhi_form": "Rabi'"
+},
+{
+"whisper": "Rabir",
+"to": "Rabi'",
+"lessons": [
+"006"
+],
+"arqadhi_form": "Rabi'"
+}
+]

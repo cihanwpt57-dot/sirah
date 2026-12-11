@@ -1,0 +1,93 @@
+# 204 - Safwan ibn al-Mu'attal - Slandered for Helping A Woman
+
+[00:06](https://youtu.be/a0NqX7HquHU?t=6) As-salāmu ʿalaykum wa-rahmatullāhi wa-barakātuh, everyone. Welcome back to the first Bismillāhi wa-l-ḥamdu li-llāhi wa-s-salātu wa-s-salāmu ʿalā Rasūli-llāhi wa-alā ālihī wa-sahbihī wa-man wālā. I want to, in shā'a Llāh ta'ālā, transition to someone that also fits within ḥadīthatul-ifq, but not amongst those who was redeemed for something bad that he did, right, or through something negative that he did.
+
+[00:30](https://youtu.be/a0NqX7HquHU?t=30) But I actually wanted to one day give a khutbah. I actually have it in my khutbah notepad. So I've got this long document where I have khutbahs that one day I'm going to give. Sometimes when I can't think of an idea on a Friday, I pull one of those khutbahs out and I sort of work with it. What about Safwan? What about Safwan?
+
+[00:46](https://youtu.be/a0NqX7HquHU?t=46) And what do I mean by that? That when Aisha radiallahu ta'ala anha was slandered, it wasn't just her that was slandered, it was also the man that was slandered too, Safwan radiallahu ta'ala anhu, because the accusation of zina ultimately is an accusation of two people, right? But obviously because of who Aisha radiallahu ta'ala anha is and the gravity of the slander as it affected her and affected the household of the Prophet sallallahu alayhi wa sallam, we often forget about the other person that was accused, which is Saflan ibn al-Mu'attal radiallahu ta'ala anhu, who is also a noble companion of the Prophet sallallahu alayhi wa sallam.
+
+[01:23](https://youtu.be/a0NqX7HquHU?t=83) So I wanted to introduce this man radiallahu ta'ala anhu but he does give another dynamic to the slander of Aisha radiallahu ta'ala anha that I think is very important to us to study as we're talking about, you know, stories of redemption and hurt feelings and the complexities of people as we all make our way towards Allah subhanahu wa ta'ala as a community bi'idhnillahi ta'ala.
+
+[01:44](https://youtu.be/a0NqX7HquHU?t=104) Safwan radiallahu ta'ala anhu is described by Ibn Abdul Bar as فَاضِلًا شُجَاعًا بَطَلًا He's someone who was a man of great virtue, a man of great courage, a man who was very brave, right? So the categorization of him fits a noble companion of the highest rank, and the Prophet shallallahu alaihi wa sallam will praise his character, as we will see.
+
+[02:10](https://youtu.be/a0NqX7HquHU?t=130) But he also comes from a very unique background. He was, radiallahu ta'ala anhu, sulami, thumma dhakwani, radiallahu ta'ala anhu,
+
+[02:22](https://youtu.be/a0NqX7HquHU?t=142) from the tribe of Banu Sulaym, and from the sub-tribe of Dhakwan. And this is a very famous tribe when you look at the history of the Arabs, and that's why it's important. A'ish mentions this as she's describing who he is in the capacity of Hadithatul Ifk.
+
+[02:40](https://youtu.be/a0NqX7HquHU?t=160) Banu Sulaym are one of the tribes of Mudar. They're not necessarily from Mecca or Medina, but they're somewhere in between. and they were known to not just be a great tribe in terms of their numbers and their strength but particularly a significant tribe as it relates to battle right so this is a military tribe a Bedouin tribe that understands all the arts of war that were often called into the conflicts of some of the major city centers if you will and when they took a side it was significant and And that's why when you look at Fatah Makkah, Banu Sulaym were amongst those that sent a thousand horsemen, right?
+
+[03:21](https://youtu.be/a0NqX7HquHU?t=201) To be as part of the army of the Prophet Sallallahu Alaihi Wasallam in the conquest of Makkah. So this is a large tribe, Banu Sulaym, that Safwan belongs to, known for their ethics, known for their courage, known for their principles of the desert, if you will.
+
+[03:36](https://youtu.be/a0NqX7HquHU?t=216) Right, they have the Bedouin principles, which means they can be very rough, but at the same time, Like they have these noble traits of hospitality, they have these noble traits of staying true to their word and other things that they would be praised for. And that's why, by the way, when you look at the Kwan, which is the sub-tribe that Sufwan is from, one of the ways that they show up in the seerah is the Prophet Sallallahu Alaihi Wasallam making dua against them, because they were one of the tribes that actually did betray the Prophet Sallallahu Alaihi Wasallam in the killing of the 70 companions who were Quran reciters in Bir Ma'una.
+
+[04:16](https://youtu.be/a0NqX7HquHU?t=256) If you go back to that tragedy when we talked about Bir Ma'una and Haditha al-Rajir after Uhud. So they, you know, they were betraying their own principle, if you will. Now, there's no indication whatsoever that Safwan had anything to do with that. But these tribes were noted as tribes that would, you know, be people who were supposed to be trustworthy.
+
+[04:36](https://youtu.be/a0NqX7HquHU?t=276) And so when they were treacherous, the Prophet Sallallahu Alaihi Wasallam prayed against them. With Safwan radiallahu ta'ala anhu, we don't know at what point he embraced Islam. We don't know at what point he actually came to Medina and joined the community of the Prophet ﷺ. But what we do know is that he was playing a very specific role in al-Muraisi' in this expedition where Aisha radiallahu ta'ala anha was going to be slandered.
+
+[05:01](https://youtu.be/a0NqX7HquHU?t=301) And that was the role of being at the saqa, being behind the army. me. And so the saqa is the rare guard and they don't just protect the army from behind. They also ensure that things are not left behind, that people are not left behind, right?
+
+[05:18](https://youtu.be/a0NqX7HquHU?t=318) So it's a noble position because you have to think about the type of person that is willing to put themselves at risk by being at the back here, right? Because ultimately, let's say that another opposing army catches up with you, you're all alone. So it does take a particular type of strategy, a particular type of skill, a particular type of character.
+
+[05:39](https://youtu.be/a0NqX7HquHU?t=339) Now, this is an important part of the life of Safan radiallahu ta'ala anhu because he's not going to find Aisha radiallahu anha in some suspicious way, right? He is exactly where the Prophet sallallahu alayhi wa sallam tells him to be. You know, we talk about the archers of Uhud.
+
+[05:56](https://youtu.be/a0NqX7HquHU?t=356) Prophet sallallahu alayhi wa sallam told them to be at a certain place. And subhanAllah, the same duty that made him virtuous made him vulnerable Because the Prophet commanded him to be there and in the process he's going to do something virtuous while being in a virtuous place. I mean, what more virtuous than finding that the wife of the Messenger of Allah was accidentally left behind and then protecting her, right, by bringing her to Medina safely.
+
+[06:23](https://youtu.be/a0NqX7HquHU?t=383) And this is the worst way to be slandered. When you get slandered doing something good, when I say the worst way, it's the best way in the sight of Allah because the Prophets were slandered in their noble capacity. but it hurts when you're doing something good and you get slandered for doing something good. Safwan radiyallahu ta'ala anhu stayed behind and Aisha radiyallahu ta'ala anha, the assumption was that she was in the caravan of the Muslims, that she was in her tent and she was being carried and they didn't realize that she wasn't in there.
+
+[06:56](https://youtu.be/a0NqX7HquHU?t=416) Aisha radiyallahu ta'ala anha had been left behind. She fell asleep. Safwan saw her, said, Subhanallah, by him in whose hand is my soul, I have never ever uncovered the privacy of any woman.
+
+[07:15](https://youtu.be/a0NqX7HquHU?t=435) So he's dignified. And he sees Aisha who lost her necklace and who stayed behind, got left behind by the army by accident, fell asleep. And Safwan sees her in the morning, meaning, recognizes her, her face is uncovered, and the only thing that he says is, إِنَّا لِلَّهِ وَإِنَّا إِلَهِ رَاجِعُونَ To Allah we belong and to Allah we return.
+
+[07:41](https://youtu.be/a0NqX7HquHU?t=461) SubhanAllah, in a story where people's tongues became too loose, Safan radiallahu anhu shows the dignity of silence and restraint. He doesn't say to Aisha, what are you doing here? What happened? I hope all is well. Can I get you some food? Can I get you some drink?
+
+[07:56](https://youtu.be/a0NqX7HquHU?t=476) like he is a very particular prototype amongst the companions of the Prophet ﷺ. You can imagine the fear of Aisha , the embarrassment, right? The fear of Safwan, he just says, إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ Aisha , she says, فَاسْتَيْقَثْتُ بِاسْتِرْجَاعِهِ حِينَ عَرَفَنِي I woke up from his إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ When he recognized me, Aisha radiallahu ta'ala anha covers her face, he kneels the camel, looks away from her, and then she gets on the camel, he leads the camel back to Medina.
+
+[08:35](https://youtu.be/a0NqX7HquHU?t=515) SubhanAllah, listen to what Aisha radiallahu ta'ala anha says. وَاللَّهِ مَا تَكَلَّمْنَا بِكَلِمَةٍ وَلَا سَمَعْتُ مِنْهُ كَلِمَةٍ غَيْرَ اسْتِرْجَاعِهِ By Allah, we didn't say a single word to each other, nor did I hear from him any word except for when he said, إِنَّا لَلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ This is a noble man, like entrusted with the task the Prophet ﷺ gave him, finding the wife of the Prophet ﷺ in the morning as they left at night and they didn't realize that she wasn't inside her house.
+
+[09:03](https://youtu.be/a0NqX7HquHU?t=543) And now, you know, not looking at Aisha radiallahu anha, not talking to her, inna lillahi wa inna li'araja'un, does everything right. And they come back to Medina. And of course, you know, it's sad because both Aisha and the Prophet will testify to this man's character.
+
+[09:23](https://youtu.be/a0NqX7HquHU?t=563) وَاللَّهِ مَا عَلِمْتُ عَلَىٰ أَهْلِي إِلَّا خَيْرًا وَلَقَدْ ذَكَرُوا رَجُلًا مَا عَلِمْتُ عَلَيْهِ إِلَّا خَيْرًا What did the Prophet say? I know nothing about my family, Aisha, except for good. And they mentioned a man about whom I know nothing except for good.
+
+[09:40](https://youtu.be/a0NqX7HquHU?t=580) مَا عَلِمْتُ إِلَّا خَيْرًا I know nothing but good about him. This is in and of itself, a testimony to his character, right? And you got to think about like, the jealous man, right? Or a leader that is insecure. That would just, just for the sake of it, just take out the punishment on that man, just to quiet some of the scandal, right?
+
+[09:59](https://youtu.be/a0NqX7HquHU?t=599) Maybe, you know, absolve this, the woman and go after the man. Think about how in the story of Yusuf , right? The wife of Al-Aziz tried to just throw Yusuf under the bus. That's a very easy narrative to make here. But the Prophet is the most noble of all creation, Aisha is noble.
+
+[10:19](https://youtu.be/a0NqX7HquHU?t=619) She's not going to throw him under the bus, Rasulullah is not going to throw him under the bus, I know nothing about him except for good, in another narration, I've never known any evil about Safan. So he doesn't become the scapegoat, he is not someone that's going to be thrown under the bus.
+
+[10:38](https://youtu.be/a0NqX7HquHU?t=638) No! It's not fair to Aisha. Aisha, it is not fair to Safwan. The only thing that he did was he brought her into Medina on the camel, and of course that's when Abdullah ibn Ubayy ibn Salul, the chief hypocrite, made the comment that he was not safe from her and she was not safe from him, indicating that there was something that went on between them.
+
+[11:00](https://youtu.be/a0NqX7HquHU?t=660) And so when Allah absolved Aisha , that becomes the story of the Muslim community. I want you to think, if you were a Safwan, right? Like, what about me? All this that was said about me, what about my honor? And we're going to see that the Prophet, peace be upon him, he still used him in battles.
+
+[11:19](https://youtu.be/a0NqX7HquHU?t=679) He still honored him. The Messenger of Allah, peace be upon him, certainly did not treat him any differently as a result of that. The Prophet, peace be upon him, did not treat him with any suspicion. But beyond that, like, what about his honor being restored? and are there human feelings about what happened to him?
+
+[11:38](https://youtu.be/a0NqX7HquHU?t=698) And this is important to study these complexities. Safwan radiAllahu ta'ala anhu, you'll find in Al-Dhahabi rahimahullah and others, the biographies, they narrate this. When he found out who slandered him, who did he confront? He confronted Hassan ibn Thabit radiAllahu ta'ala anhu.
+
+[11:55](https://youtu.be/a0NqX7HquHU?t=715) And so he went straight to Hassan and Hassan had also, you know, in one of the narrations, like as he was doing poetry about the tribes, he mentioned the tribe of Mudar and perhaps something that would have hurt the tribe of Safwan.
+
+[12:12](https://youtu.be/a0NqX7HquHU?t=732) So there's bad feelings there anyway, like you were one of those that slandered and certainly Hassan, has a serious tongue, right? I mean, a tongue that is powerful. So Safwan is a type like, I'm a Bedouin, I'm someone that works in a military capacity.
+
+[12:29](https://youtu.be/a0NqX7HquHU?t=749) I don't speak with my tongue. i speak with my fists like that type of personality and so what does he do he goes up to hassan ibn thabit and he hits him with his sword like the the butt of his sword and he says talakka he said basically um you know meet the edge of my sword because i am a man who when i'm attacked i don't respond with poetry if you attack me with poetry i'm not going to respond to you with poetry.
+
+[13:00](https://youtu.be/a0NqX7HquHU?t=780) I'm going to respond to you with my hand. That's the personality type. And so he hit Hassan ibn Thabit and he actually wounded him. Imagine now being the Prophet sallallahu alayhi wasallam. Like, okay, I understand why Safwan did that. I mean, at the end of the day, like he too has his feelings.
+
+[13:17](https://youtu.be/a0NqX7HquHU?t=797) He too was a man who was noble and did everything that he was supposed to do. And in the process, look what happened to him, right? So you have the case of Abu Bakr and And Mistah, may Allah be pleased with them. Now you have the case of Safwan and Hassan, may Allah be pleased with them.
+
+[13:33](https://youtu.be/a0NqX7HquHU?t=813) So how's the Prophet Sallallahu Alaihi Wasallam going to deal with this situation? Because technically speaking, he wounded Hassan ibn Thabit, radiallahu ta'ala anhu. And this was beyond the flogging, the punishment that Hassan already has to undergo, radiallahu anhu, for slandering our mother Aisha, radiallahu ta'ala anhu.
+
+[13:49](https://youtu.be/a0NqX7HquHU?t=829) And this shows you the wisdom of the Prophet Sallallahu Alaihi Wasallam. Rasulullah Sallallahu Alaihi Wasallam compensated Hassan radiallahu ta'ala anhu for the wound even though Hassan was wounded for the wound that he caused to the life of the Prophet Sallallahu Alaihi Wasallam to the wife of the Prophet Sallallahu Alaihi Wasallam with that slander Rasulullah Sallallahu Alaihi Wasallam still in fairness, in justice, in mercy compensated Hassan but he didn't punish Safwan radiallahu anhu it shows you how the messenger of Allah Sallallahu Alaihi Wasallam is balancing these things out out to where there's fairness, there's grace, there's an understanding of people's feelings.
+
+[14:26](https://youtu.be/a0NqX7HquHU?t=866) But that understanding of people's feelings never means departing from justice and no person would have a right to be more hurt than the Prophet Sallallahu Alaihi Wasallam by his companions in this regard. And of course, when scandal takes place, then the highest figure amongst those scandalized is the one that's going to be hurt most.
+
+[14:43](https://youtu.be/a0NqX7HquHU?t=883) At the end of the day, this was an attempt to undermine the Prophet Sallallahu Alaihi Wasallam. Of course, Hassan did not have that intention as Mistah did not have that intention you know I forgot to mention that Mistah's sister Hind was one of those radiallahu anhu that used to compose poetry in praise of the prophet sallallahu alaihi wasallam these people loved the prophet sallallahu alaihi wasallam but they fell and the messenger of allah sallallahu alaihi wasallam did not discount them and as we would see in the life of Hassan ibn Thabit radiallahu anhu Aisha radiallahu anhu still treated him with respect many many years years later, even though she was hurt, of course, by what he had done in this regard, asked for Safwan radiAllahu ta'ala anhu.
+
+[15:21](https://youtu.be/a0NqX7HquHU?t=921) He was a quiet man and indeed he spoke with his hands, not with his tongue. He continued to be a person who was active in Al-Jihadu Fi Sabilillah, in multiple battles. His death is actually disputed. So one narration says that he's one of the shuhada in Armenia.
+
+[15:39](https://youtu.be/a0NqX7HquHU?t=939) So, he died as a shaheed in Armenia. Another narration places him as one of the shuhada of Sumay-Saat. Sumay-Saat is in modern day, Turkiya. And there is a maqam for him that is there.
+
+[15:57](https://youtu.be/a0NqX7HquHU?t=957) And it says, subhanAllah, that as he fought the Romans, that he broke his leg and he continued to fight nobly in the battlefield even after his leg was broken, radiAllahu ta'ala anhu, until he died shaheed. So both of the narrations of his death mark him as a shaheed radiallahu ta'ala anhu.
+
+[16:14](https://youtu.be/a0NqX7HquHU?t=974) And again, there's a maqam for him, at least at the time that the sources were written. We're talking about 700 years ago, so I'm not sure if that's still the case around Sumayyisat. May Allah Azza wa Jal be pleased with him. May Allah Subh'anaHu Wa Ta-A'la honor him.
+
+[16:30](https://youtu.be/a0NqX7HquHU?t=990) May Allah Azza wa Jal allow us to be amongst these honored people. And may Allah Azza wa Jal allow us to learn from this example too, that sometimes our feelings will be hurt, reasonably so, and sometimes we'll be slandered when doing the right thing. But in the process of that, Allah Azza wa Jal does not just understand the shortcomings and the redemption for those that cause the harm, but Allah Azza wa Jal understands that it's a process for us to come out of that harm as well that was caused to us.
+
+[16:59](https://youtu.be/a0NqX7HquHU?t=1019) May Allah Azza wa Jal always allow us to deal with these in the most noble of ways. Allahumma ameen. Jazakum Allahu khayran. والسلام عليكم ورحمة الله وبركاته

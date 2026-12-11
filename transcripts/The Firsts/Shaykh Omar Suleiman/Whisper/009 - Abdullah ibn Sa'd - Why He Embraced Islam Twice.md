@@ -1,0 +1,95 @@
+# 009 - Abdullah ibn Sa'd - Why He Embraced Islam Twice
+
+[00:05](https://youtu.be/x4VFkz3MA44?t=5) As-salamu alaykum wa rahmatullahi wa barakatuh dear brothers and sisters welcome back to the first bismillah walhamdulillah wassalatu wassalamu ala rasulillah wa ala alihi wa sahbihi wa man wala so inshallah ta'ala i wanted to keep us just for a few more episodes in this concept of redemption and i'm trying to choose some of the greatest redemption stories based upon how bad the the crime was.
+
+[00:30](https://youtu.be/x4VFkz3MA44?t=30) And of course, we were with people that hurt the Prophet Sallallahu Alaihi Wasallam deeply personally, which shows you the ethics of the messenger of Allah Sallallahu Alaihi Wasallam and that he wasn't telling other people to do something that he wasn't willing to do himself Alayhi Salatu Wasallam. In fact, the Prophet Sallallahu Alaihi Wasallam's capacity of forgiveness and mercy was greater than everyone else.
+
+[00:48](https://youtu.be/x4VFkz3MA44?t=48) He was willing to forgive people that did some of the worst things to him and his family Sallallahu Alaihi Wasallam. Now, when we were in the episode of Habbar, when we got to his portion and i spoke about this idea that the prophet sallallahu alayhi wa sallam marked some people for death even in fatah mecca right so even if you found these people hanging on to the kaaba this group of people had committed such heinous crimes that they should be killed and of course in the case of ikrama in the case of habar they were forgiven because of something thing that happened other than what the Prophet had put forth.
+
+[01:30](https://youtu.be/x4VFkz3MA44?t=90) And I mentioned a name of someone who probably has the most ironic switch in what his biography actually is titled and what it could have been. And that is Abdullah ibn Sa'd ibn Abi Salih. This man could have had a title as an apostate who hurt the Prophet after having been so so close to him , who was killed by the Prophet after one of the greatest forms of betrayal.
+
+[01:59](https://youtu.be/x4VFkz3MA44?t=119) So he combines multiple elements here. But instead, his biography in Sira Alam al-Nubula, Imam al-Dhahabi says, Abdullah ibn Abi-Sarh ibn al-Harith, al-amir qaid al-juyush. Abdullah ibn Abi-Sarh ibn al-Harith, the commander, the leader of armies, not al-jais, not one army.
+
+[02:21](https://youtu.be/x4VFkz3MA44?t=141) No, the person who went on to become an Amir, who went on to become a leader in Islam, and who went on to lead armies in the history of Islam. So what makes him so unique? So first and foremost, he was the foster brother of Uthman ibn Affan radiAllahu ta'ala Anhu.
+
+[02:38](https://youtu.be/x4VFkz3MA44?t=158) So he and Uthman radiAllahu ta'ala Anhu were brothers through Ridha'a, through nursing. And that is particularly because his biological mother also nursed Sayyidina Uthman radiAllahu ta'ala Anhu. So they were very close, and again, they were brothers through that nursing.
+
+[02:55](https://youtu.be/x4VFkz3MA44?t=175) And his story actually starts off like many of as-sabiqoon, many of the firsts, right? Those who were muhajirun, those who made hijrah with the Prophet ﷺ. He accepted Islam early in Mecca, he migrated to Medina, and then this story really, really takes a turn.
+
+[03:14](https://youtu.be/x4VFkz3MA44?t=194) Because it's one thing to say that someone migrated to Abyssinia And then the persecution caught up to them It's one thing to say that someone migrated to Medina And then they got apprehended It's one thing to say that someone waited out in Mecca And they thought they were going to embrace Islam But then something overtook them Towards the time when the Prophet ﷺ was going to make hijrah Because they couldn't fathom leaving Mecca In the case of Abdullah He accepted Islam He migrated with the Prophet ﷺ So he is one of the first.
+
+[03:44](https://youtu.be/x4VFkz3MA44?t=224) He made hijrah. On top of that, he serves as a scribe of the wahi of the Prophet ﷺ, of the revelation that came to the Prophet ﷺ. So imagine all of the honor here. He's one of the few literate companions. He can write the Qur'an as the Prophet ﷺ dictates it to him as it comes to him from the Lord of the worlds.
+
+[04:05](https://youtu.be/x4VFkz3MA44?t=245) However, he apostates from Islam in Medina with the Prophet ﷺ. after having attained, being one of the first, making Hizrah, and being one of the scribes of the revelation. And he goes back to Mecca to rejoin Quraysh.
+
+[04:23](https://youtu.be/x4VFkz3MA44?t=263) And he starts to hurt the Prophet ﷺ in one of the most vicious ways possible, which is that he starts to suggest that something is wrong with the revelation. He starts to try to undermine the credibility of the Prophet ﷺ.
+
+[04:39](https://youtu.be/x4VFkz3MA44?t=279) And I want to pause here for a moment, it because if you look at Abu Jahl and you look at some of those that were oppressing the Prophet sallallahu alayhi wa sallam in Mecca, they knew he was a prophet. They knew something was special about the Quran. And so he wants to come back and he wants to prove himself to Quraysh that he is indeed amongst them.
+
+[04:55](https://youtu.be/x4VFkz3MA44?t=295) So he says, إِنِّي كُنْتُ أُصَرِّفُ مُحَمَّدًا صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمُ حَيْثُ شِئْتُ كَانَ يُمْلِي عَلَيَّ الشَّيْءِ فَأَقُولُ أَوْ أَكْتُبُ كَذَا وَكَذَا فَيَقُولُ نَعْم He said that I used to turn Muhammad sallallahu alayhi wa sallam in any direction that I wanted to.
+
+[05:15](https://youtu.be/x4VFkz3MA44?t=315) He'd tell me to write something down, and I'd say, okay. And then I would say, should I write this? And he would say yes. Now, this was a vicious lie. And I want to actually pause here to say that there are some Islamophobes that will use weak narrations to suggest that Abdullah ibn Sa'ad was actually telling the Prophet sallallahu alayhi wa sallam, and write this, write that, and the Prophet ﷺ was writing it to try to undermine the credibility of the Prophet ﷺ.
+
+[05:34](https://youtu.be/x4VFkz3MA44?t=334) Rather, Allah ﷻ sent down a condemnation of Abdullah ibn Sa'ad in the Qur'an. Now imagine, you used to write the Qur'an, and now you are claiming that as you were writing the revelation coming to the Prophet ﷺ, that you were able to change things here or there, and tamper with the wahi.
+
+[05:54](https://youtu.be/x4VFkz3MA44?t=354) And now the same Qur'an that you were entrusted with writing has a verse that comes down to condemn you. Allah Azawajal says, وَمَنْ أَظْلَمُ مِمَّنْ افْتَرَىٰ عَلَىٰ اللَّهِ كَذِبًا أَوْ قَالَ أُوحِيَ إِلَيَّ وَلَمْ يُوحَىٰ إِلَيْهِ شَيْءٌ وَمَنْ قَالَ سَأُنزِلُ مِثْلَ مَا أَنزَلَ اللَّهِ In Surah Al-An'am, verse 93, Allah Azawajal says, And who is more unjust than the one who invents a lie about Allah?
+
+[06:19](https://youtu.be/x4VFkz3MA44?t=379) Or says, it has been revealed to me, and nothing has been revealed to him.
+
+[06:28](https://youtu.be/x4VFkz3MA44?t=388) grand claims, these lies about revelation, and Allah condemned him with the revelation. Can you imagine the state that he was in? Can you imagine if he died in that state, what it would be like? So the Prophet when he granted the general amnesty, one of the people that the Prophet excluded from that amnesty was Abdullah ibn Sa'd ibn Abi Sarh.
+
+[06:51](https://youtu.be/x4VFkz3MA44?t=411) And the Prophet said, if you see this man, then he is killed no matter what his situation is. So what happens? The day of Fath Makkah comes, the Prophet enters, the Messenger of Allah grants amnesty to people, the Prophet forgives some of the people that hurt him in the worst of ways, and at some point Uthman ibn Affan comes with his brother Abdullah ibn Sa'ad, his foster brother.
+
+[07:20](https://youtu.be/x4VFkz3MA44?t=440) And Abdullah ibn Sa'ad comes comes before the Prophet to extend his hand to pledge allegiance to the Messenger of Allah . The Messenger of Allah does something very interesting. He pauses for the first two times, so he doesn't respond to his extending of his hand.
+
+[07:41](https://youtu.be/x4VFkz3MA44?t=461) And then on the third time, the Prophet accepts his pledge and accepts his repentance. repentance. After that happens, the Prophet, he says to the companions, he said, did no one notice?
+
+[07:57](https://youtu.be/x4VFkz3MA44?t=477) Like he was on that list, meaning, you know, did no one think to do what they were told? Basically that he had done so much harm to the Prophet and to Islam that someone should have executed the order of the Messenger of Allah .
+
+[08:13](https://youtu.be/x4VFkz3MA44?t=493) And they said, Ya Rasulullah, why didn't you just wink or something, right? Why didn't you signal with your eye that we should take him out? And the Prophet Sallallahu Alaihi Wasallam said, إِنَّهُ لَا يَنْبَغِي لِنَبِيٍّ أَنْ تَكُونَ لَهُ خَائِنَةُ الْأَعْيُنِ Verily, it is not befitting for a Prophet to have deceitful eyes.
+
+[08:33](https://youtu.be/x4VFkz3MA44?t=513) SubhanAllah, look at the principle here. Prophet Sallallahu Alaihi Wasallam is saying, no, the man came to me and extended his hand for a pledge. I'm not going to betray him and wink and signal to take him out. The Prophet Sallallahu Alaihi Wasallam was simply saying, why did no one act upon the order before, right? Why did no one act upon the order to kill him with all the harm that he had done?
+
+[08:53](https://youtu.be/x4VFkz3MA44?t=533) So that shows you, you know, while Hamza radiallahu ta'ala anhu had his chest cut open by Wahshi radiallahu anhu and the Prophet sallallahu alayhi wa sallam forgave him. If you think about the consequence of Abdullah ibn Sa'ad ibn Abi Sarh back in Mecca talking about what he did to the Quran and making these claims and inventing all these lies about Islam, that's incredibly hurtful, right?
+
+[09:12](https://youtu.be/x4VFkz3MA44?t=552) And harmful. to the message of the Prophet , but the messenger of Allah is a man who abides by principle. If he would have winked to the Sahaba, if he would have done anything, if he would have simply pointed to him instead of accepted his allegiance, then they would have taken him out.
+
+[09:29](https://youtu.be/x4VFkz3MA44?t=569) He would have died a disbeliever. He would have died an apostate. He would have died so disgraced, someone who was one of the first people to migrate, someone who made hijrah, someone who was persecuted early on, someone who wrote down revelation early on, and this would have been his ending. but then something strange happens with him.
+
+[09:45](https://youtu.be/x4VFkz3MA44?t=585) Ibn Abd al-Barr, he says, وَأَسْلَمَ عَبْدُ اللهِ بْنِ سَعْدِ بِنْ أَبِي صَرْحِ أَيَّامَ الْفَتْحِ فَحَسُنَ إِسْلَامُهُ فَلَمْ يَظْهَرْ مِنْهُ شَيْءٌ يُنْكَرُ عَلَيْهِ بَعْدَ ذَلِكَ وَهُوَ أَحَدُ النُّجَبَاءِ الْعُقَلَاءِ الْكُرَمَاءِ مِنْ قُرَيْشِ He says that not only did Abdullah ibn Sa'ad accept Islam during the early days of the conquest.
+
+[10:07](https://youtu.be/x4VFkz3MA44?t=607) He says his Islam became good. He actually became a really, really good Muslim. And nothing objectionable appeared from him after that day. He was one of the most noble, one of the most intelligent, one of the most generous men of Quraysh. Someone might say, well, that's convenient, right?
+
+[10:23](https://youtu.be/x4VFkz3MA44?t=623) Like, you know, if he really didn't believe, then, you know, he's going to show it at some point. But subhanAllah, when the messenger of Allah s .a .w. passes away, had Abdullah ibn Sa'd had any doubt in his heart at that point, then he would have fled to the Romans or to the Persians.
+
+[10:42](https://youtu.be/x4VFkz3MA44?t=642) He would have joined the ranks of Musaylim al-Kadhab. He would have had multiple opportunities to apostate. But instead, you see him as an excellent worshiper. You see him changing. And SubhanAllah, this is very interesting because, you know, it's one thing when you have someone that committed horrible crimes against the Prophet before becoming Muslim and they become Muslim and Islam does away with everything before that.
+
+[11:05](https://youtu.be/x4VFkz3MA44?t=665) It's another thing to have a person join Islam, leave Islam and then come back and his Islam be described as excellent. But this is the way the Sahaba saw him and clearly you see what happens later on in his his life, if you are from Egypt, if you are from Nusr, during the Khilafah of Umar ibn Khattab , Abdullah was appointed as the commander of Al-Maymana, which is the right wing of the army, as they conquered Egypt under Amr ibn al-'As.
+
+[11:36](https://youtu.be/x4VFkz3MA44?t=696) And during the Khilafah of Uthman , Abdullah actually became the governor of Egypt , replacing Amr ibn al-'As . So you have to imagine that how Allah عز و جل is using him now under the khilafah of Umar, under the command of Amr al-Aas.
+
+[11:53](https://youtu.be/x4VFkz3MA44?t=713) He is the commander of the right flank of the army. He is the commander of the right flank of the army. And Allah سُبْحَانَهُ وَ تَعَالَى honors him after Amr al-Aas to become the governor of Egypt itself. But beyond that, Allah سُبْحَانَهُ وَ تَعَالَى blessed him to be one who would lead جُيُوش who would lead armies into Africa and so you find that he has some of the greatest commands going into North Africa especially and in his army under his command were the four Abadila Abdullah ibn Zubair, Abdullah ibn Umar Abdullah ibn Abbas and Abdullah ibn Umar ibn al-As they're all serving under him under his command
+
+[12:39](https://youtu.be/x4VFkz3MA44?t=759) as he starts to now penetrate into north africa and the battles between the muslims and the byzantines in fact when he reaches the area close to libya he meets a man that was known as jorjail gregory the great and jorjail he comes out to him with up to 200 000 soldiers and because of what he knew of abdullah ibn sa'ad he said whoever kills abdullah ibn sa'ad will receive 100 000 dinars and i will marry my daughter to him right so gregory was giving an incentive to his own army specifically with a bounty on abdullah ibn saad's head because of how fierce he was in battle and because of how competent he was as a commander of that army
+
+[13:24](https://youtu.be/x4VFkz3MA44?t=804) that included some of the greatest companions of the prophet sallallahu alaihi wasallam so get him a hundred thousand dinars and you get to marry my daughter so when abdullah ibn saad heard about this he said to the muslims whoever kills Gregory, I'll give him 100 ,000 dinars and I'll marry Gregory's daughter to him and I'll appoint him over his land.
+
+[13:46](https://youtu.be/x4VFkz3MA44?t=826) And so the battle broke out after Fajr until Dhuhr. And on one of those days, lo and behold, the great Abdullah ibn Zubayr, like his father, who never shied away, was able to penetrate and get all the way behind the Byzantine lines and through their elite horsemen.
+
+[14:05](https://youtu.be/x4VFkz3MA44?t=845) and he struck Gregory and struck him down and Allah subhanahu wa ta'ala granted the Muslims victory. So on this man's hand, Abdullah ibn Sa'ad radiallahu ta'ala anhu, much of Libya, much of Tunisia, much of Algeria was under his command and directly tied to his efforts, radiallahu ta'ala anhu, this man who once betrayed the Prophet sallallahu alayhi wa sallam so severely that Quran came down to condemn him for his behavior.
+
+[14:32](https://youtu.be/x4VFkz3MA44?t=872) And then after Uthman passes away, he decides not to participate in any of the fitnah, in any of the trials and tribulations and the civil wars between the Sahabah. Imam al-Dhahabi says, وَقِيلَ شَهِدَ صِفِّينَ It said that he attended the battle between Ali and Mu'awiyah but وَالظَّاهِرُ أَنَّهُ اعْتَزَلَ الْفِتْنَةَ وَانْزَوَى إِلَى الرَّمْلَةِ he said but what is more apparent is that he left the fitna altogether and instead he retired in Ramla which is a town in Palestine and some of the narrations say Asqalan which is Gaza so he goes to Palestine and he sets up there to avoid all the civil
+
+[15:18](https://youtu.be/x4VFkz3MA44?t=918) strife and to avoid the fitna between the sahaba and here's where perhaps the most fascinating thing about him comes out and and there are many things about him that are fascinating, is that he used to make this du'a. And some of you might remember Prayers of the Pious, the series that I did on Prayers of the Pious, and I mentioned this du'a.
+
+[15:36](https://youtu.be/x4VFkz3MA44?t=936) He said, اللهم اجعل خاتمة عملي صلاة الفجر Oh Allah, make the last of my deeds صلاة الفجر Let the last of my deeds be صلاة الفجر So after leading these armies and after having gone through this journey, this transition in his own life رضي الله تعالى عنه clearly now the Qur'an is beloved to him his worship is beloved to him certainty has settled in his heart after the shaitan was able to take him to a grievous action from which most people would never recover but here he is now asking Allah subhanahu wa ta'ala in his zuhud, in his asceticism and in his love of Salah and his love of the Qur'an that Allah Azawajal makes his last deed Salatul Fajr and Yazid ibn Abi Habib he narrates that during
+
+[16:21](https://youtu.be/x4VFkz3MA44?t=981) the night night, Abdullah kept on asking his companions, is Fajr here yet? Is Fajr here yet? And he says that I could feel the cool breeze of the time of Sahr, of the time right before Fajr and he was looking out to the sky.
+
+[16:38](https://youtu.be/x4VFkz3MA44?t=998) And then when they said that Fajr has come, he said O Allah make the last of my deeds Salatul Fajr. And so he made his wudu and and he prayed his sunnah and then he started to pray fajr and in the first rak'ah he read surat al-fatihah and surat al-adiyat and then in the second rak'ah he read surat al-fatihah and another surah and then right as he turned his face to saslim to the right salam alaikum to the right as soon as he turned to the left right after he said assalamu alaikum allah took his soul and he died in the place of his salat al-fajr رضي الله تعالى عنه Imagine a man who was commanded to be killed Because of
+
+[17:23](https://youtu.be/x4VFkz3MA44?t=1043) the grievous action that he committed Which is really unmatched By any of the companions of the Prophet صلى الله عليه وسلم And the Prophet صلى الله عليه وسلم spares him And he goes on to lead some of the most consequential conquests in Islam And instead of dying at the hand of the Prophet صلى الله عليه وسلم Or a companion He dies a Muslim And his last deed is praying Salatul Fajr May Allah SWT allow us to have that hope as well That we can return back to him no matter what we have done And may Allah Azzawajal make the best of our deeds The last of them May Allah Azzawajal not take us in our lowest moments But take us in our best moments And may Allah Azzawajal allow us to have a death in sujood After Salatul Fajr Or whatever it may be in a place of Ibadah Allahumma Ameen Wassalamualaikum warahmatullahi wabarakatuh Nabi Muhammad wa ala alihi wa sahbihi
+
+[18:08](https://youtu.be/x4VFkz3MA44?t=1088) ajma'in
+
+[18:14](https://youtu.be/x4VFkz3MA44?t=1094) Thanks for watching!
