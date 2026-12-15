@@ -1,12 +1,13 @@
 # Sira – Transkripte
 
-Prophetenbiografie (Sira) und Gefährten: automatisch erzeugte Transkripte (überwiegend Whisper large-v3) arabischer und englischer Unterrichtsreihen.
-Übernommen am 11.12.2026 aus einer Proton-Drive-Sammlung („Sirah und Hadith Commentary – Transkripte“).
+Prophetenbiografie (Sira) und Gefährten: automatisch erzeugte Transkripte (überwiegend Whisper large-v3) von Unterrichtsreihen.
+Übernommen am 11.12.2026 aus einer Proton-Drive-Sammlung („Sirah und Hadith Commentary – Transkripte“), ergänzt am 15.12.2026 („YouTube Transcripts“).
 
 | Reihe | Lehrer | Sprache | Lektionen | Hauptfassung | Playlist |
 |---|---|---|---|---|---|
 | Fiqh as-Sīra an-Nabawiyya | Shaykh Muḥammad Saʿīd Ramaḍān al-Būṭī | Arabisch | 70 | `transcripts/Fiqh as-Sira/Shaykh Muhammad Sa'id Ramadan al-Buti/Whisper/` | https://www.youtube.com/playlist?list=PL01kYZIehH-qxUD5MiDAZUzOTsNKYE9zN |
 | Seerah of Prophet Muhammad (Yasir Qadhi) | Shaykh Yasir Qadhi | Englisch | 100 | `transcripts/Seerah of Prophet Muhammad/Shaykh Yasir Qadhi/Merged/` | https://www.youtube.com/playlist?list=PLAEA99D24CA2F9A8F |
+| Sirat Ibn Hisham (Tahdhib), Arabic lessons | Shaykh Muhammad Mujir al-Khatib | Arabisch | 30 | `transcripts/Sirat Ibn Hisham/Shaykh Muhammad Mujir al-Khatib/Whisper/` | https://www.youtube.com/playlist?list=PLnOjMvsZhJLiyRllB-azvv-H2XgJ-oXgZ |
 | Sīrat al-Ḥabīb | Shaykh Saʿīd al-Kamalī | Arabisch | 102 | `transcripts/Sirat al-Habib/Shaykh Sa'id al-Kamali/Whisper/` | https://www.youtube.com/playlist?list=PLFkuO76ICjPkxCbn7PrDvMpio4oHlT2om |
 | Stories of the Prophets (Mufti Menk) | Mufti Ismail Menk | Englisch | 29 | `transcripts/Stories of the Prophets/Mufti Ismail Menk/Whisper/` | https://www.youtube.com/playlist?list=PL9821CA747E7E0674 |
 | The Firsts: The Forerunners of Islam | Shaykh Omar Suleiman | Englisch | 204 | `transcripts/The Firsts/Shaykh Omar Suleiman/Whisper/` | https://www.youtube.com/playlist?list=PLQ02IYL5pmhHFl7j6wPcFTZmlQvRhsejp |
@@ -14,11 +15,11 @@ Prophetenbiografie (Sira) und Gefährten: automatisch erzeugte Transkripte (übe
 
 ## Aufbau
 
-- `transcripts/<Werk>/<Lehrer>/<Fassung>/<NNN> - <Thema>.md` – eine Lektion pro Datei, jeder Absatz beginnt mit `[mm:ss]`.
+- `transcripts/<Werk>/<Lehrer>/<Fassung>/<NNN> - <Thema> [Video-ID].md` – eine Lektion pro Datei, jeder Absatz beginnt mit `[mm:ss]`.
 - Fassungen: `Whisper` (Whisper large-v3), `Merged` (aus mehreren Quellen korrigiert; wo vorhanden die beste Fassung),
   `Jais-ASR`, `Gemini`, `Qwen` (Vergleichstranskripte), `Arqadhi` (redigierte Mitschriften von Freiwilligen).
-- `overview.json` (Angaben zur Reihe), `renames.json` (Original-YouTube-Titel mit Video-ID in `[…]`),
-  `Processing Log.md`, `<Fassung>/Raw Data/` (Rohdaten).
+- `overview.json` (Angaben zur Reihe, Themen je Lektion), `renames.json` (falls vorhanden: Original-YouTube-Titel mit
+  Video-ID in `[…]`), `Processing Log.md`, `<Fassung>/Raw Data/` (Rohdaten).
 
 ## Hinweise zu den Reihen
 
@@ -41,6 +42,14 @@ English lecture series: Shaykh Yasir Qadhi on the life of the Prophet ﷺ, from 
 - Arqadhi has lessons 1-44 and 46-101. Lesson 45 (summary of the Makkan period) has no text on the blog, lessons 102-104 (the Prophet's mosque and grave, Abu Bakr's khilafah) are not on it.
 - Whisper (2026-12-02/03) with language auto: in 37 lessons passages where English speech had been written as an Arabic or Urdu translation were transcribed again as English (107 passages found, those in lessons 16 and 63 rejected; list in Raw Data *.repair.json). Short Arabic quotations in those passages can be translated or transliterated. Shorter passages of this kind may remain.
 - Topics are the YouTube titles. Merged (100 lessons): Whisper with names, terms and Arabic quotations corrected from Arqadhi; judged from the text, not by listening.
+
+### Sirat Ibn Hisham (Tahdhib), Arabic lessons – Shaykh Muhammad Mujir al-Khatib
+
+Readings (with explanation) of Ibn Hisham's Sira by Shaykh Muhammad Mujir al-Khatib al-Hasani at Siyer Akademi, Istanbul, in Arabic; the video descriptions give the pages of the Siyer Yayınları edition. 29 lessons and an ijazah ceremony, about 33.8 h.
+
+- Playlist of Siyer Akademi; the same 30 videos are in the playlist 'تهذيب سيرة ابن هشام' on the teacher's own channel. His separate 14-part series 'مختصر سيرة النبي لابن هشام' is not included.
+- Lesson numbers are playlist positions; no. 30 is the ijazah ceremony. Topics are the video titles (2026-12-12); the page ranges per timestamp are in the YouTube descriptions.
+- No. 30 (ijazah ceremony) is partly in Turkish. Whisper ran with language ar, so the Turkish passages appear as an Arabic rendering (a translation by the model), not as what was said; validate.py reports 250 non-Arabic words. Lessons 1-29 are Arabic lessons and read normally (2026-12-13).
 
 ### Sīrat al-Ḥabīb – Shaykh Saʿīd al-Kamalī
 
